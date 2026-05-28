@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Surya Yesu — A Memory</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Poppins;
+    background:#050816;
+    color:white;
+}
+
+/* INTRO */
+
+#intro{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+/* BUTTON */
+
+button{
+    padding:14px 28px;
+    background:#ffd60a;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+/* CONTENT */
+
+#content{
+    display:none;
+    padding:20px;
+}
+
+/* CARD */
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    border-left:4px solid #ffd60a;
+    border-radius:12px;
+    margin-bottom:30px;
+}
+
+/* IMAGE */
+
+.card img{
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* TITLE */
+
+h1,h2{
+    color:#ffd60a;
+}
+
+/* FINAL */
+
+.final{
+    text-align:center;
+    margin-top:50px;
+    line-height:2;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<div id="intro">
+
+<h1>Some stories begin silently…</h1>
+
+<p>This is one of them.</p>
+
+<button onclick="openMemory()">
+
+Open Memory 🎁
+
+</button>
+
+</div>
+
+<!-- CONTENT -->
+
+<div id="content">
+
+<h1>🏏 Surya Yesu — A Memory</h1>
+
+<!-- 6TH -->
+
+<div class="card">
+
+<h2>📍 6th Standard</h2>
+
+<img src="photos/6thstd.jpg">
+
+<p>
+
+The first time I saw you…<br>
+
+I didn’t know one small moment
+
+would stay in memory for years.
+
+</p>
+
+</div>
+
+<!-- SCHOOL -->
+
+<div class="card">
+
+<h2>📍 School Days</h2>
+
+<img src="photos/school.jpg">
+
+<p>
+
+Years passed in the same corridors…<br>
+
+but some people quietly remain special.
+
+</p>
+
+</div>
+
+<!-- CRICKET -->
+
+<div class="card">
+
+<h2>🏏 Cricket Journey</h2>
+
+<img src="photos/cricket.jpg">
+
+<p>
+
+Watching you play cricket always felt inspiring.
+
+</p>
+
+</div>
+
+<!-- TALK -->
+
+<div class="card">
+
+<h2>📍 First Conversation</h2>
+
+<img src="photos/talk.jpg">
+
+<p>
+
+Funny how one conversation can suddenly
+
+make years of memories feel real.
+
+</p>
+
+</div>
+
+<!-- TODAY -->
+
+<div class="card">
+
+<h2>📍 Today</h2>
+
+<img src="photos/today.jpg">
+
+<p>
+
+Life moves fast…<br>
+
+but some memories stay still.
+
+</p>
+
+</div>
+
+<!-- FINAL -->
+
+<div class="final">
+
+<h2>
+
+Happy Birthday Surya Yesu 🏏✨
+
+</h2>
+
+<p>
+
+I never said much before…<br>
+
+not because it didn’t matter,<br>
+
+but because some things stay more beautiful in silence.
+<br><br>
+
+Keep smiling.<br>
+
+Keep shining.<br>
+
+Keep chasing your dreams.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- MUSIC -->
+
+<audio id="music" loop>
+
+<source src="music.mp3" type="audio/mp3">
+
+</audio>
+
+<script>
+
+function openMemory(){
+
+document.getElementById("intro").style.display="none";
+
+document.getElementById("content").style.display="block";
+
+document.getElementById("music").play();
+
+}
+
+</script>
+
+</body>
+</html>
